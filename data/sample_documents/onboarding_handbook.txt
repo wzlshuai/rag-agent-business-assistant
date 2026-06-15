@@ -1,0 +1,14 @@
+New Hire Onboarding Handbook
+
+The onboarding workflow starts after HR confirms the signed offer letter.
+The hiring manager submits an onboarding request with the employee name,
+start date, department, device preference, software access list, and mentor.
+
+IT prepares the laptop, email account, VPN profile, and required software.
+The mentor schedules the first-week check-in and helps the new hire understand
+team documents, sprint routines, and communication channels.
+
+During the first week, the new hire completes security awareness training,
+reads the data handling policy, and confirms access to the project management
+system. Any missing access should be reported through the IT service desk.
+
